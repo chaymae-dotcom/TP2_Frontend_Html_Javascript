@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="monStyle.css">
+    <title>TP2_Frontend_HTML_Javascript_Exercice4_2</title>
+</head>
+<body>
+    <h1>Calculatrice</h1>
+   <div class="Calculatrice">
+    <input type="text" id="resultat" readonly>
+    <div>
+        <button onclick="suprimerAll()">CL</button>
+        <button onclick="suprimer()">C</button>
+        <button onclick="afficherValeur('/')">/</button>
+        <button onclick="afficherValeur('*')">*</button>
+    </div>
+    <div>
+        <button onclick="afficherValeur('7')">7</button>
+        <button onclick="afficherValeur('8')">8</button>
+        <button onclick="afficherValeur('9')">9</button>
+        <button onclick="afficherValeur('-')">-</button>
+    </div>
+    <div>
+        <button onclick="afficherValeur('4')">4</button>
+        <button onclick="afficherValeur('5')">5</button>
+        <button onclick="afficherValeur('6')">6</button>
+        <button onclick="afficherValeur('+')">+</button>
+    </div>
+    <div>
+        <button onclick="afficherValeur('1')">1</button>
+        <button onclick="afficherValeur('2')">2</button>
+        <button onclick="afficherValeur('3')">3</button>
+        <button onclick="calculer()">=</button>
+    </div>
+    <div>
+        <button class="btn_0" onclick="afficherValeur('0')">0</button>
+        <button onclick="afficherValeur('.')">.</button>
+    </div>
+   </div> 
+    <script src="monJava.js"></script>
+</body>
+</html>

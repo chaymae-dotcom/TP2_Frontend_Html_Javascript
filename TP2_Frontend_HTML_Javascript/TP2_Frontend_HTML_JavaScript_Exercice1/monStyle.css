@@ -1,0 +1,11 @@
+.rectangle{
+    background-color: #FE6F5E;
+    width: 250px; 
+    height: 250px;
+}
+input[type="button"]:hover{
+    background-color: #C0C0C0;
+}
+input[type="button"]{
+    margin-inline-start: 93px;
+}

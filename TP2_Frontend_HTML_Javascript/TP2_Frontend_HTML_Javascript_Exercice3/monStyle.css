@@ -1,0 +1,7 @@
+input[type="button"]{
+    margin-inline-start: 250px;
+    margin-top: 16px;
+}
+input[type="button"]:hover{
+    background-color: #B2BEB5;
+}

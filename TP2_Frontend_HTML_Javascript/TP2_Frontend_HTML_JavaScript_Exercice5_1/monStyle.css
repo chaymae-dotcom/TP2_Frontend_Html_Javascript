@@ -1,0 +1,24 @@
+ body {
+ font-family: Arial, sans-serif;
+ text-align: center;
+ margin: 20px;
+}
+ .Carousel {
+ max-width: 600px;
+ margin: 0 auto;
+}
+.Carousel img {
+ width: 100%;
+ height: auto;
+ display: none;
+}
+.Carousel img.active {
+ display: block;
+}
+.buttons {
+ margin-top: 10px;
+}
+button {
+ padding: 10px 20px;
+ margin: 0 10px;
+}

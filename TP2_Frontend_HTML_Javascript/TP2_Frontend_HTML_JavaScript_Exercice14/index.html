@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="monStyle.css">
+    <title>Frontend_HTML_Javascript_Exercice15</title>
+</head>
+<body>
+    <h2>Exemple de Drag and Drop</h2> 
+    <div class="container">
+         <div id="source" class="box" ondrop="drop(event)" ondragover="allowDrop(event)">
+             <h3>À déplacer</h3>
+              <button draggable="true" ondragstart="drag(event)" id="item1">Élément 1</button>
+               <button draggable="true" ondragstart="drag(event)" id="item2">Élément 2</button> 
+               <button draggable="true" ondragstart="drag(event)" id="item3">Élément 3</button> </div>
+                <div id="target" class="box" ondrop="drop(event)" ondragover="allowDrop(event)">
+             <h3>Déposer ici</h3>
+             </div> 
+            </div>
+    <script src="monStyle.js"></script>
+</body>
+</html>

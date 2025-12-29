@@ -1,0 +1,9 @@
+p{
+    font-size: 50px;
+}
+input[type="button"] :hover{
+background-color: #BEBFC5;
+}
+input[type="button"]{
+    margin-inline-start: 230px;
+}

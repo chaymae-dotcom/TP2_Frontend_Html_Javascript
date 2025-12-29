@@ -1,0 +1,9 @@
+button:hover{
+background-color: beige;
+}
+input[type=number]:hover{
+    background-color: beige;
+}
+input[type=text]:hover{
+    background-color: beige;
+}
